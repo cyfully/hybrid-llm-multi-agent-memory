@@ -11,7 +11,9 @@
 | `backends.py`、`experiment.py` | 模型适配、三组实验、实测 Token、轨迹和规则评分 |
 | `download_qwen.py`、`start_qwen.ps1` | 固定 Qwen4 模型版本、断点下载、完整性校验、本地启动 |
 | `test_protocol.py` | 独立的机制单元测试，使用指定输入和输出 |
-| `report.py`、`deliverables/` | 生成六页双栏报告、八页可编辑 PPT、对比图及 CSV |
+| `report.py`、`deliverables/` | 双栏报告、课堂展示 PPT、讲稿、对比图及 CSV |
+
+课堂展示使用 SYSU-PPT 05 版。第 1–9 页主讲，第 10 页为提问环节，第 11 页为补充数据与参考链接。[课堂展示 PPT](deliverables/课堂展示.pptx) · [逐页讲稿与答疑备忘](deliverables/课堂展示_讲稿.md)
 
 `results/<组名>/trace.json` 只包含真实模型调用。每个案例完成后原子写入。报告和图的覆盖范围取自已完成案例。
 
@@ -70,4 +72,4 @@ python -m pip install -r requirements-report.txt
 python report.py --skip-slides --team '姓名甲（系统与实验），姓名乙（测试集、报告与汇报）'
 ```
 
-报告按真实轨迹生成指标、费用效果图和失败分析。`--skip-slides` 保留现有演示文稿。PPT 的讲稿在演讲者备注内，预计 5–6 分钟。报告生成脚本接受 `--font` 指定可嵌入 PDF 的中文 TTF。分工请替换为实际组员信息。
+报告按真实轨迹生成指标、费用效果图和失败分析。`--skip-slides` 保留仓库中的 SYSU 模板演示文稿。演讲者备注和逐页讲稿均按 5–6 分钟安排。报告生成脚本接受 `--font` 指定可嵌入 PDF 的中文 TTF。分工请替换为实际组员信息。
