@@ -1,0 +1,4 @@
+﻿mode,cases,rounds,correct_rounds,round_accuracy,audit_rounds,correct_audits,total_tokens,usd_equivalent,qwen_input_tokens,qwen_output_tokens,qwen_list_usd,combined_reference_usd,large_call_ratio,task_success,memory_consistency,audit_accuracy,constraint_violations,occupied_conflicts,audit_disagrees_with_record
+small,12,192,111,0.578125,60,27,94512,0.0,92170,2342,0.006047628,0.006047628,0.0,0.0,0.634765625,0.45,38,34,20
+large,12,192,192,1.0,60,60,4151435,4.043844,0,0,0.0,4.043844,1.0,1.0,1.0,1.0,0,0,0
+hybrid,12,192,156,0.8125,60,47,1357720,1.114334,56727,2362,0.004034157,1.118368157,0.23809523809523808,0.0,0.8802083333333334,0.7833333333333333,0,0,6

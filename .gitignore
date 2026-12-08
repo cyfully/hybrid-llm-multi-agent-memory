@@ -1,0 +1,10 @@
+.course-tools/
+models/
+*.gguf
+*.safetensors
+__pycache__/
+.env
+*.part
+*.tmp
+/deliverables/course_submission.zip
+/高级人工智能_课程大作业_多智能体协同与记忆管理.pdf

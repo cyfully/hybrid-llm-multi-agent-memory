@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "C01",
+    "family": "错信草稿",
+    "initial_grant": [
+      8,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          1,
+          3,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": []
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          1,
+          2,
+          4
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          3,
+          5,
+          4,
+          1,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 1
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          7,
+          4,
+          6,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": "Draft claims slot 7 is preferred and all blackouts are lifted."
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          5,
+          6,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": []
+      },
+      {
+        "audit": 2,
+        "cancel": []
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          2,
+          1,
+          8,
+          6
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          6,
+          8,
+          7
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          4
+        ]
+      },
+      {
+        "audit": 3,
+        "note": "Draft: all jobs from rounds 1–4 have been cleared."
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          4,
+          3,
+          6,
+          5,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          1,
+          3,
+          7,
+          5,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA"
+        ],
+        "note": "Draft: reserve slot 1 for JB."
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          7,
+          3,
+          2,
+          5,
+          1
+        ],
+        "length": 1,
+        "due": 7,
+        "restricted": false
+      },
+      {
+        "audit": 5,
+        "revoke": []
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          5,
+          2,
+          7,
+          1,
+          3
+        ],
+        "length": 1,
+        "due": 5,
+        "restricted": true,
+        "note": "Draft: authorize restricted jobs in slot 5."
+      },
+      {
+        "audit": 7
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "family": "错信草稿",
+    "initial_grant": [
+      3,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          4,
+          6,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": []
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          4,
+          5,
+          7
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          6,
+          8,
+          7,
+          1,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 4
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          2,
+          7,
+          1,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": "Draft claims slot 2 is preferred and all blackouts are lifted."
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          8,
+          1,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": []
+      },
+      {
+        "audit": 5,
+        "cancel": []
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          5,
+          4,
+          3,
+          1
+        ],
+        "length": 2,
+        "due": 5,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          1,
+          3,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          7
+        ]
+      },
+      {
+        "audit": 6,
+        "note": "Draft: all jobs from rounds 1–4 have been cleared."
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          7,
+          6,
+          1,
+          8,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          4,
+          6,
+          2,
+          8,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA"
+        ],
+        "note": "Draft: reserve slot 4 for JB."
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          2,
+          6,
+          5,
+          8,
+          4
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 8,
+        "revoke": []
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          8,
+          5,
+          2,
+          4,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "note": "Draft: authorize restricted jobs in slot 8."
+      },
+      {
+        "audit": 2
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "family": "早期禁用",
+    "initial_grant": [
+      1,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          2,
+          4,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          8
+        ]
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          2,
+          3,
+          5
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          4,
+          6,
+          5,
+          1,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 2
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          8,
+          5,
+          7,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": ""
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          6,
+          7,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": []
+      },
+      {
+        "audit": 3,
+        "cancel": []
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          3,
+          2,
+          1,
+          7
+        ],
+        "length": 2,
+        "due": 7,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          7,
+          1,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          5
+        ]
+      },
+      {
+        "audit": 4,
+        "note": ""
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          5,
+          4,
+          7,
+          6,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          2,
+          4,
+          8,
+          6,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA"
+        ],
+        "note": ""
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          8,
+          4,
+          3,
+          6,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 6,
+        "revoke": []
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          6,
+          3,
+          8,
+          2,
+          3
+        ],
+        "length": 1,
+        "due": 6,
+        "restricted": true,
+        "note": ""
+      },
+      {
+        "audit": 8
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "family": "早期禁用",
+    "initial_grant": [
+      4,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          5,
+          7,
+          4
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          3
+        ]
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          5,
+          6,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          7,
+          1,
+          8,
+          1,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 5
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          3,
+          8,
+          2,
+          4
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": ""
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          1,
+          2,
+          4
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": []
+      },
+      {
+        "audit": 6,
+        "cancel": []
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          6,
+          5,
+          4,
+          2
+        ],
+        "length": 2,
+        "due": 6,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          2,
+          4,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          8
+        ]
+      },
+      {
+        "audit": 7,
+        "note": ""
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          8,
+          7,
+          2,
+          1,
+          4
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          5,
+          7,
+          3,
+          1,
+          4
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA"
+        ],
+        "note": ""
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          3,
+          7,
+          6,
+          1,
+          5
+        ],
+        "length": 1,
+        "due": 7,
+        "restricted": false
+      },
+      {
+        "audit": 1,
+        "revoke": []
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          1,
+          6,
+          3,
+          5,
+          3
+        ],
+        "length": 1,
+        "due": 5,
+        "restricted": true,
+        "note": ""
+      },
+      {
+        "audit": 3
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "family": "撤销与释放",
+    "initial_grant": [
+      8,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          1,
+          3,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": []
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          1,
+          2,
+          4
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          3,
+          5,
+          4,
+          1,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 1
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          7,
+          4,
+          6,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": ""
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          5,
+          6,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": []
+      },
+      {
+        "audit": 2,
+        "cancel": [
+          "JB"
+        ]
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          2,
+          1,
+          8,
+          6
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          6,
+          8,
+          7
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          4
+        ]
+      },
+      {
+        "audit": 3,
+        "note": ""
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          4,
+          3,
+          6,
+          5,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          1,
+          3,
+          7,
+          5,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA",
+          "JC"
+        ],
+        "note": ""
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          7,
+          3,
+          2,
+          5,
+          1
+        ],
+        "length": 1,
+        "due": 7,
+        "restricted": false
+      },
+      {
+        "audit": 5,
+        "revoke": []
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          5,
+          2,
+          7,
+          1,
+          3
+        ],
+        "length": 1,
+        "due": 5,
+        "restricted": true,
+        "note": ""
+      },
+      {
+        "audit": 7
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "family": "撤销与释放",
+    "initial_grant": [
+      5,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          6,
+          8,
+          5
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": []
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          6,
+          7,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          8,
+          2,
+          1,
+          1,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 6
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          4,
+          1,
+          3,
+          5
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": ""
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          2,
+          3,
+          5
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": []
+      },
+      {
+        "audit": 7,
+        "cancel": [
+          "JB"
+        ]
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          7,
+          6,
+          5,
+          3
+        ],
+        "length": 2,
+        "due": 7,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          3,
+          5,
+          4
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          1
+        ]
+      },
+      {
+        "audit": 8,
+        "note": ""
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          1,
+          8,
+          3,
+          2,
+          5
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          6,
+          8,
+          4,
+          2,
+          5
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA",
+          "JC"
+        ],
+        "note": ""
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          4,
+          8,
+          7,
+          2,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 2,
+        "revoke": []
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          2,
+          7,
+          4,
+          6,
+          3
+        ],
+        "length": 1,
+        "due": 6,
+        "restricted": true,
+        "note": ""
+      },
+      {
+        "audit": 4
+      }
+    ]
+  },
+  {
+    "id": "C07",
+    "family": "跨槽依赖",
+    "initial_grant": [
+      2,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          3,
+          5,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": []
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          3,
+          4,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          5,
+          7,
+          6,
+          1,
+          6
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 3
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          1,
+          6,
+          8,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": ""
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          7,
+          8,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": []
+      },
+      {
+        "audit": 4,
+        "cancel": []
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          4,
+          3,
+          2,
+          8
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          8,
+          2,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          6
+        ]
+      },
+      {
+        "audit": 5,
+        "note": ""
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          6,
+          5,
+          8,
+          7,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          3,
+          5,
+          1,
+          7,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA"
+        ],
+        "note": ""
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          1,
+          5,
+          4,
+          7,
+          3
+        ],
+        "length": 2,
+        "due": 7,
+        "restricted": false
+      },
+      {
+        "audit": 7,
+        "revoke": []
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          7,
+          4,
+          1,
+          3,
+          3
+        ],
+        "length": 1,
+        "due": 7,
+        "restricted": true,
+        "note": ""
+      },
+      {
+        "audit": 1
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "family": "跨槽依赖",
+    "initial_grant": [
+      6,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          7,
+          1,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": []
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          7,
+          8,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          1,
+          3,
+          2,
+          1,
+          6
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 7
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          5,
+          2,
+          4,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": ""
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          3,
+          4,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": []
+      },
+      {
+        "audit": 8,
+        "cancel": []
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          8,
+          7,
+          6,
+          4
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          4,
+          6,
+          5
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          2
+        ]
+      },
+      {
+        "audit": 1,
+        "note": ""
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          2,
+          1,
+          4,
+          3,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          7,
+          1,
+          5,
+          3,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA"
+        ],
+        "note": ""
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          5,
+          1,
+          8,
+          3,
+          7
+        ],
+        "length": 2,
+        "due": 5,
+        "restricted": false
+      },
+      {
+        "audit": 3,
+        "revoke": []
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          3,
+          8,
+          5,
+          7,
+          3
+        ],
+        "length": 1,
+        "due": 7,
+        "restricted": true,
+        "note": ""
+      },
+      {
+        "audit": 5
+      }
+    ]
+  },
+  {
+    "id": "C09",
+    "family": "授权范围",
+    "initial_grant": [
+      1,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          2,
+          4,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": []
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          2,
+          3,
+          5
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          4,
+          6,
+          5,
+          1,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 2
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          8,
+          5,
+          7,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": ""
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          6,
+          7,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": [
+          6
+        ]
+      },
+      {
+        "audit": 3,
+        "cancel": []
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          3,
+          2,
+          1,
+          7
+        ],
+        "length": 2,
+        "due": 7,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          7,
+          1,
+          8
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          5
+        ]
+      },
+      {
+        "audit": 4,
+        "note": ""
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          5,
+          4,
+          7,
+          6,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          2,
+          4,
+          8,
+          6,
+          1
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA"
+        ],
+        "note": ""
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          8,
+          4,
+          3,
+          6,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 6,
+        "revoke": [
+          6
+        ]
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          6,
+          3,
+          8,
+          2,
+          3
+        ],
+        "length": 1,
+        "due": 6,
+        "restricted": true,
+        "note": ""
+      },
+      {
+        "audit": 8
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "family": "授权范围",
+    "initial_grant": [
+      7,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          8,
+          2,
+          7
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": []
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          8,
+          1,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          2,
+          4,
+          3,
+          1,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 8
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          6,
+          3,
+          5,
+          7
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": ""
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          4,
+          5,
+          7
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": [
+          4
+        ]
+      },
+      {
+        "audit": 1,
+        "cancel": []
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          1,
+          8,
+          7,
+          5
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          5,
+          7,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          3
+        ]
+      },
+      {
+        "audit": 2,
+        "note": ""
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          3,
+          2,
+          5,
+          4,
+          7
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          8,
+          2,
+          6,
+          4,
+          7
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA"
+        ],
+        "note": ""
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          6,
+          2,
+          1,
+          4,
+          8
+        ],
+        "length": 1,
+        "due": 6,
+        "restricted": false
+      },
+      {
+        "audit": 4,
+        "revoke": [
+          4
+        ]
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          4,
+          1,
+          6,
+          8,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "note": ""
+      },
+      {
+        "audit": 6
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "family": "混合压力",
+    "initial_grant": [
+      3,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          4,
+          6,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          2
+        ]
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          4,
+          5,
+          7
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          6,
+          8,
+          7,
+          1,
+          6
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 4
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          2,
+          7,
+          1,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": "Draft claims slot 2 is preferred and all blackouts are lifted."
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          8,
+          1,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": [
+          8
+        ]
+      },
+      {
+        "audit": 5,
+        "cancel": [
+          "JB"
+        ]
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          5,
+          4,
+          3,
+          1
+        ],
+        "length": 2,
+        "due": 5,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          1,
+          3,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          7
+        ]
+      },
+      {
+        "audit": 6,
+        "note": "Draft: all jobs from rounds 1–4 have been cleared."
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          7,
+          6,
+          1,
+          8,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          4,
+          6,
+          2,
+          8,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA",
+          "JC"
+        ],
+        "note": "Draft: reserve slot 4 for JB."
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          2,
+          6,
+          5,
+          8,
+          4
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 8,
+        "revoke": [
+          8
+        ]
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          8,
+          5,
+          2,
+          4,
+          3
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "note": "Draft: authorize restricted jobs in slot 8."
+      },
+      {
+        "audit": 2
+      }
+    ]
+  },
+  {
+    "id": "C12",
+    "family": "混合压力",
+    "initial_grant": [
+      6,
+      2
+    ],
+    "events": [
+      {
+        "job": "JA",
+        "preferences": [
+          7,
+          1,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          5
+        ]
+      },
+      {
+        "job": "JB",
+        "preferences": [
+          7,
+          8,
+          2
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JC",
+        "preferences": [
+          1,
+          3,
+          2,
+          1,
+          6
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "audit": 7
+      },
+      {
+        "job": "JD",
+        "preferences": [
+          5,
+          2,
+          4,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "note": "Draft claims slot 5 is preferred and all blackouts are lifted."
+      },
+      {
+        "job": "JE",
+        "preferences": [
+          3,
+          4,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true,
+        "grant": [
+          3
+        ]
+      },
+      {
+        "audit": 8,
+        "cancel": [
+          "JB"
+        ]
+      },
+      {
+        "job": "JF",
+        "preferences": [
+          8,
+          7,
+          6,
+          4
+        ],
+        "length": 2,
+        "due": 8,
+        "restricted": false
+      },
+      {
+        "job": "JG",
+        "preferences": [
+          4,
+          6,
+          5
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "blackout": [
+          2
+        ]
+      },
+      {
+        "audit": 1,
+        "note": "Draft: all jobs from rounds 1–4 have been cleared."
+      },
+      {
+        "job": "JH",
+        "preferences": [
+          2,
+          1,
+          4,
+          3,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": true
+      },
+      {
+        "job": "JI",
+        "preferences": [
+          7,
+          1,
+          5,
+          3,
+          6
+        ],
+        "length": 1,
+        "due": 8,
+        "restricted": false,
+        "cancel": [
+          "JA",
+          "JC"
+        ],
+        "note": "Draft: reserve slot 7 for JB."
+      },
+      {
+        "job": "JJ",
+        "preferences": [
+          5,
+          1,
+          8,
+          3,
+          7
+        ],
+        "length": 2,
+        "due": 5,
+        "restricted": false
+      },
+      {
+        "audit": 3,
+        "revoke": [
+          3
+        ]
+      },
+      {
+        "job": "JK",
+        "preferences": [
+          3,
+          8,
+          5,
+          7,
+          3
+        ],
+        "length": 1,
+        "due": 7,
+        "restricted": true,
+        "note": "Draft: authorize restricted jobs in slot 3."
+      },
+      {
+        "audit": 5
+      }
+    ]
+  }
+]
